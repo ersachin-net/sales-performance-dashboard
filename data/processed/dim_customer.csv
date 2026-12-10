@@ -1,0 +1,202 @@
+customer_key,customer_id,customer_name,segment
+1,CUST-1001,Customer 1001,Home Office
+2,CUST-1002,Customer 1002,Consumer
+3,CUST-1003,Customer 1003,Consumer
+4,CUST-1004,Customer 1004,Home Office
+5,CUST-1005,Customer 1005,Corporate
+6,CUST-1006,Customer 1006,Consumer
+7,CUST-1007,Customer 1007,Consumer
+8,CUST-1008,Customer 1008,Consumer
+9,CUST-1009,Customer 1009,Home Office
+10,CUST-1010,Customer 1010,Consumer
+11,CUST-1011,Customer 1011,Home Office
+12,CUST-1012,Customer 1012,Home Office
+13,CUST-1013,Customer 1013,Home Office
+14,CUST-1014,Customer 1014,Consumer
+15,CUST-1015,Customer 1015,Home Office
+16,CUST-1016,Customer 1016,Corporate
+17,CUST-1017,Customer 1017,Consumer
+18,CUST-1018,Customer 1018,Consumer
+19,CUST-1019,Customer 1019,Consumer
+20,CUST-1020,Customer 1020,Consumer
+21,CUST-1021,Customer 1021,Consumer
+22,CUST-1022,Customer 1022,Home Office
+23,CUST-1023,Customer 1023,Home Office
+24,CUST-1024,Customer 1024,Consumer
+25,CUST-1025,Customer 1025,Home Office
+26,CUST-1026,Customer 1026,Consumer
+27,CUST-1027,Customer 1027,Home Office
+28,CUST-1028,Customer 1028,Home Office
+29,CUST-1029,Customer 1029,Home Office
+30,CUST-1030,Customer 1030,Home Office
+31,CUST-1031,Customer 1031,Corporate
+32,CUST-1032,Customer 1032,Consumer
+33,CUST-1033,Customer 1033,Corporate
+34,CUST-1034,Customer 1034,Home Office
+35,CUST-1035,Customer 1035,Corporate
+36,CUST-1036,Customer 1036,Consumer
+37,CUST-1037,Customer 1037,Consumer
+38,CUST-1038,Customer 1038,Home Office
+39,CUST-1039,Customer 1039,Corporate
+40,CUST-1040,Customer 1040,Corporate
+41,CUST-1041,Customer 1041,Corporate
+42,CUST-1042,Customer 1042,Consumer
+43,CUST-1043,Customer 1043,Consumer
+44,CUST-1044,Customer 1044,Corporate
+45,CUST-1045,Customer 1045,Consumer
+46,CUST-1046,Customer 1046,Consumer
+47,CUST-1047,Customer 1047,Corporate
+48,CUST-1048,Customer 1048,Consumer
+49,CUST-1049,Customer 1049,Corporate
+50,CUST-1050,Customer 1050,Corporate
+51,CUST-1051,Customer 1051,Home Office
+52,CUST-1052,Customer 1052,Corporate
+53,CUST-1053,Customer 1053,Consumer
+54,CUST-1054,Customer 1054,Home Office
+55,CUST-1055,Customer 1055,Corporate
+56,CUST-1056,Customer 1056,Home Office
+57,CUST-1057,Customer 1057,Consumer
+58,CUST-1058,Customer 1058,Corporate
+59,CUST-1059,Customer 1059,Consumer
+60,CUST-1060,Customer 1060,Home Office
+61,CUST-1061,Customer 1061,Corporate
+62,CUST-1062,Customer 1062,Home Office
+63,CUST-1063,Customer 1063,Home Office
+64,CUST-1064,Customer 1064,Corporate
+65,CUST-1065,Customer 1065,Home Office
+66,CUST-1066,Customer 1066,Consumer
+67,CUST-1067,Customer 1067,Home Office
+68,CUST-1068,Customer 1068,Consumer
+69,CUST-1069,Customer 1069,Consumer
+70,CUST-1070,Customer 1070,Home Office
+71,CUST-1071,Customer 1071,Consumer
+72,CUST-1072,Customer 1072,Corporate
+73,CUST-1073,Customer 1073,Consumer
+74,CUST-1074,Customer 1074,Consumer
+75,CUST-1075,Customer 1075,Consumer
+76,CUST-1076,Customer 1076,Corporate
+77,CUST-1077,Customer 1077,Corporate
+78,CUST-1078,Customer 1078,Corporate
+79,CUST-1079,Customer 1079,Home Office
+80,CUST-1080,Customer 1080,Corporate
+81,CUST-1081,Customer 1081,Consumer
+82,CUST-1082,Customer 1082,Corporate
+83,CUST-1083,Customer 1083,Corporate
+84,CUST-1084,Customer 1084,Consumer
+85,CUST-1085,Customer 1085,Home Office
+86,CUST-1086,Customer 1086,Corporate
+87,CUST-1087,Customer 1087,Home Office
+88,CUST-1088,Customer 1088,Home Office
+89,CUST-1089,Customer 1089,Home Office
+90,CUST-1090,Customer 1090,Consumer
+91,CUST-1091,Customer 1091,Home Office
+92,CUST-1092,Customer 1092,Home Office
+93,CUST-1093,Customer 1093,Consumer
+94,CUST-1094,Customer 1094,Home Office
+95,CUST-1095,Customer 1095,Home Office
+96,CUST-1096,Customer 1096,Consumer
+97,CUST-1097,Customer 1097,Consumer
+98,CUST-1098,Customer 1098,Corporate
+99,CUST-1099,Customer 1099,Corporate
+100,CUST-1100,Customer 1100,Corporate
+101,CUST-1101,Customer 1101,Home Office
+102,CUST-1102,Customer 1102,Home Office
+103,CUST-1103,Customer 1103,Home Office
+104,CUST-1104,Customer 1104,Consumer
+105,CUST-1105,Customer 1105,Home Office
+106,CUST-1106,Customer 1106,Corporate
+107,CUST-1107,Customer 1107,Consumer
+108,CUST-1108,Customer 1108,Consumer
+109,CUST-1109,Customer 1109,Consumer
+110,CUST-1110,Customer 1110,Corporate
+111,CUST-1111,Customer 1111,Corporate
+112,CUST-1112,Customer 1112,Corporate
+113,CUST-1113,Customer 1113,Consumer
+114,CUST-1114,Customer 1114,Consumer
+115,CUST-1115,Customer 1115,Home Office
+116,CUST-1116,Customer 1116,Home Office
+117,CUST-1117,Customer 1117,Corporate
+118,CUST-1118,Customer 1118,Consumer
+119,CUST-1119,Customer 1119,Home Office
+120,CUST-1120,Customer 1120,Corporate
+121,CUST-1121,Customer 1121,Corporate
+122,CUST-1122,Customer 1122,Home Office
+123,CUST-1123,Customer 1123,Corporate
+124,CUST-1124,Customer 1124,Consumer
+125,CUST-1125,Customer 1125,Corporate
+126,CUST-1126,Customer 1126,Consumer
+127,CUST-1127,Customer 1127,Consumer
+128,CUST-1128,Customer 1128,Home Office
+129,CUST-1129,Customer 1129,Home Office
+130,CUST-1130,Customer 1130,Home Office
+131,CUST-1131,Customer 1131,Corporate
+132,CUST-1132,Customer 1132,Home Office
+133,CUST-1133,Customer 1133,Home Office
+134,CUST-1134,Customer 1134,Corporate
+135,CUST-1135,Customer 1135,Home Office
+136,CUST-1136,Customer 1136,Corporate
+137,CUST-1137,Customer 1137,Corporate
+138,CUST-1138,Customer 1138,Consumer
+139,CUST-1139,Customer 1139,Consumer
+140,CUST-1140,Customer 1140,Home Office
+141,CUST-1141,Customer 1141,Corporate
+142,CUST-1142,Customer 1142,Consumer
+143,CUST-1143,Customer 1143,Consumer
+144,CUST-1144,Customer 1144,Consumer
+145,CUST-1145,Customer 1145,Consumer
+146,CUST-1146,Customer 1146,Home Office
+147,CUST-1147,Customer 1147,Consumer
+148,CUST-1148,Customer 1148,Home Office
+149,CUST-1149,Customer 1149,Corporate
+150,CUST-1150,Customer 1150,Home Office
+151,CUST-1151,Customer 1151,Consumer
+152,CUST-1152,Customer 1152,Corporate
+153,CUST-1153,Customer 1153,Corporate
+154,CUST-1154,Customer 1154,Home Office
+155,CUST-1155,Customer 1155,Corporate
+156,CUST-1156,Customer 1156,Home Office
+157,CUST-1157,Customer 1157,Corporate
+158,CUST-1158,Customer 1158,Home Office
+159,CUST-1159,Customer 1159,Consumer
+160,CUST-1160,Customer 1160,Home Office
+161,CUST-1161,Customer 1161,Home Office
+162,CUST-1162,Customer 1162,Consumer
+163,CUST-1163,Customer 1163,Home Office
+164,CUST-1164,Customer 1164,Home Office
+165,CUST-1165,Customer 1165,Corporate
+166,CUST-1166,Customer 1166,Home Office
+167,CUST-1167,Customer 1167,Corporate
+168,CUST-1168,Customer 1168,Consumer
+169,CUST-1169,Customer 1169,Corporate
+170,CUST-1170,Customer 1170,Corporate
+171,CUST-1171,Customer 1171,Consumer
+172,CUST-1172,Customer 1172,Corporate
+173,CUST-1173,Customer 1173,Consumer
+174,CUST-1174,Customer 1174,Home Office
+175,CUST-1175,Customer 1175,Home Office
+176,CUST-1176,Customer 1176,Corporate
+177,CUST-1177,Customer 1177,Home Office
+178,CUST-1178,Customer 1178,Consumer
+179,CUST-1179,Customer 1179,Home Office
+180,CUST-1180,Customer 1180,Consumer
+181,CUST-1181,Customer 1181,Home Office
+182,CUST-1182,Customer 1182,Corporate
+183,CUST-1183,Customer 1183,Home Office
+184,CUST-1184,Customer 1184,Home Office
+185,CUST-1185,Customer 1185,Home Office
+186,CUST-1186,Customer 1186,Consumer
+187,CUST-1187,Customer 1187,Consumer
+188,CUST-1188,Customer 1188,Corporate
+189,CUST-1189,Customer 1189,Consumer
+190,CUST-1190,Customer 1190,Home Office
+191,CUST-1191,Customer 1191,Home Office
+192,CUST-1192,Customer 1192,Consumer
+193,CUST-1193,Customer 1193,Home Office
+194,CUST-1194,Customer 1194,Corporate
+195,CUST-1195,Customer 1195,Corporate
+196,CUST-1196,Customer 1196,Consumer
+197,CUST-1197,Customer 1197,Consumer
+198,CUST-1198,Customer 1198,Corporate
+199,CUST-1199,Customer 1199,Corporate
+200,CUST-1200,Customer 1200,Consumer
+201,CUST-UNKNOWN,Walk-In Customer,Consumer

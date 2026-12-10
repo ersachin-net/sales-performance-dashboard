@@ -1,0 +1,17 @@
+region_key,region_code,region_name,country,state_province,city
+1,Central|Illinois|Chicago,Central,United States,Illinois,Chicago
+2,Central|Minnesota|Minneapolis,Central,United States,Minnesota,Minneapolis
+3,Central|Texas|Austin,Central,United States,Texas,Austin
+4,Central|Texas|Dallas,Central,United States,Texas,Dallas
+5,East|Massachusetts|Boston,East,United States,Massachusetts,Boston
+6,East|New Jersey|Newark,East,United States,New Jersey,Newark
+7,East|New York|New York City,East,United States,New York,New York City
+8,East|Pennsylvania|Philadelphia,East,United States,Pennsylvania,Philadelphia
+9,South|Florida|Miami,South,United States,Florida,Miami
+10,South|Georgia|Atlanta,South,United States,Georgia,Atlanta
+11,South|North Carolina|Charlotte,South,United States,North Carolina,Charlotte
+12,South|Tennessee|Nashville,South,United States,Tennessee,Nashville
+13,West|California|Los Angeles,West,United States,California,Los Angeles
+14,West|California|San Francisco,West,United States,California,San Francisco
+15,West|Oregon|Portland,West,United States,Oregon,Portland
+16,West|Washington|Seattle,West,United States,Washington,Seattle

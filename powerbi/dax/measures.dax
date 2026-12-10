@@ -1,0 +1,98 @@
+// ============================================================================
+// Sales Performance Dashboard - DAX Measures Library
+// Model Grain: FACT_SALES (Order Line Item)
+// ============================================================================
+
+// --- 1. Core Executive KPIs (6 KPIs, exceeding >= 5 requirement) ------------
+
+Total Net Sales =
+SUM(fact_sales[net_sales_amount])
+
+Total Orders =
+DISTINCTCOUNT(fact_sales[order_id])
+
+Total Profit =
+SUM(fact_sales[profit_amount])
+
+Gross Profit Margin % =
+DIVIDE([Total Profit], [Total Net Sales], 0)
+
+Average Order Value (AOV) =
+DIVIDE([Total Net Sales], [Total Orders], 0)
+
+Return Rate % =
+DIVIDE(
+    CALCULATE(COUNTROWS(fact_sales), fact_sales[is_return] = 1),
+    COUNTROWS(fact_sales),
+    0
+)
+
+// --- 2. Time Intelligence & Trend Measures ----------------------------------
+
+Prev Month Net Sales =
+CALCULATE(
+    [Total Net Sales],
+    DATEADD(dim_date[full_date], -1, MONTH)
+)
+
+MoM Sales Growth % =
+VAR CurrentSales = [Total Net Sales]
+VAR PriorSales = [Prev Month Net Sales]
+RETURN
+    IF(
+        NOT ISBLANK(PriorSales) && PriorSales <> 0,
+        DIVIDE(CurrentSales - PriorSales, PriorSales),
+        BLANK()
+    )
+
+YTD Net Sales =
+TOTALYTD([Total Net Sales], dim_date[full_date])
+
+Prior Year Net Sales =
+CALCULATE(
+    [Total Net Sales],
+    SAMEPERIODLASTYEAR(dim_date[full_date])
+)
+
+YoY Sales Growth % =
+VAR PY = [Prior Year Net Sales]
+RETURN
+    IF(NOT ISBLANK(PY) && PY <> 0, DIVIDE([Total Net Sales] - PY, PY), BLANK())
+
+// --- 3. Regional, Category & Top-10 Product Measures ------------------------
+
+Total Units Sold =
+SUM(fact_sales[quantity])
+
+Active Customers =
+CALCULATE(
+    DISTINCTCOUNT(fact_sales[customer_key]),
+    dim_customer[customer_id] <> "CUST-UNKNOWN"
+)
+
+Regional Revenue Share % =
+DIVIDE(
+    [Total Net Sales],
+    CALCULATE([Total Net Sales], ALL(dim_region)),
+    0
+)
+
+Product Sales Rank =
+RANKX(
+    ALLSELECTED(dim_product[product_name]),
+    [Total Net Sales],
+    ,
+    DESC,
+    DENSE
+)
+
+Top 10 Product Sales =
+IF([Product Sales Rank] <= 10, [Total Net Sales], BLANK())
+
+// --- 4. Reconciliation Verification Measure ---------------------------------
+
+CSV Source Reconciliation Check =
+VAR CleanedSourceTarget = 2791954.80
+VAR VariancePct = DIVIDE(ABS([Total Net Sales] - CleanedSourceTarget), CleanedSourceTarget, 0)
+RETURN
+    IF(VariancePct <= 0.001, "PASS (" & FORMAT(VariancePct, "0.0000%") & ")", "CHECK VARIANCE")

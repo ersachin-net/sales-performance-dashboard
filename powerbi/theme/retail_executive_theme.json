@@ -1,0 +1,63 @@
+{
+  "name": "Retail & E-Commerce Executive Theme",
+  "dataColors": [
+    "#0F4C81",
+    "#00A896",
+    "#F28F3B",
+    "#E63946",
+    "#5C6B73",
+    "#457B9D",
+    "#2A9D8F",
+    "#E9C46A"
+  ],
+  "background": "#F6F8FA",
+  "foreground": "#1E293B",
+  "tableAccent": "#0F4C81",
+  "good": "#00A896",
+  "neutral": "#F28F3B",
+  "bad": "#E63946",
+  "visualStyles": {
+    "*": {
+      "*": {
+        "background": [
+          {
+            "color": { "solid": { "color": "#FFFFFF" } },
+            "transparency": 0
+          }
+        ],
+        "border": [
+          {
+            "show": true,
+            "color": { "solid": { "color": "#E2E8F0" } },
+            "radius": 8
+          }
+        ],
+        "title": [
+          {
+            "show": true,
+            "fontColor": { "solid": { "color": "#0F172A" } },
+            "fontSize": 13,
+            "fontFamily": "Segoe UI Semibold"
+          }
+        ]
+      }
+    },
+    "card": {
+      "*": {
+        "labels": [
+          {
+            "color": { "solid": { "color": "#0F4C81" } },
+            "fontSize": 26,
+            "fontFamily": "Segoe UI Bold"
+          }
+        ],
+        "categoryLabels": [
+          {
+            "color": { "solid": { "color": "#64748B" } },
+            "fontSize": 11
+          }
+        ]
+      }
+    }
+  }
+}

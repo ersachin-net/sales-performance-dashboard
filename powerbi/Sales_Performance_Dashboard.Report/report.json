@@ -1,0 +1,24 @@
+{
+  "config": "{\"version\":\"5.51\",\"themeCollection\":{\"baseTheme\":{\"name\":\"CY24SU06\",\"version\":\"5.51\",\"type\":2}}}",
+  "layoutOptimization": 0,
+  "sections": [
+    {
+      "displayName": "Executive Sales Overview",
+      "displayOption": 1,
+      "height": 720,
+      "width": 1280,
+      "name": "ReportSectionExecOverview",
+      "ordinal": 0,
+      "visualContainers": []
+    },
+    {
+      "displayName": "Data Quality & Reconciliation",
+      "displayOption": 1,
+      "height": 720,
+      "width": 1280,
+      "name": "ReportSectionReconciliation",
+      "ordinal": 1,
+      "visualContainers": []
+    }
+  ]
+}

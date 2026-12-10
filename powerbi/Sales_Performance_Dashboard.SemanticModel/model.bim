@@ -1,0 +1,124 @@
+{
+  "name": "Sales_Performance_Dashboard",
+  "compatibilityLevel": 1567,
+  "model": {
+    "culture": "en-US",
+    "defaultPowerBIDataSourceVersion": "powerBI_V3",
+    "tables": [
+      {
+        "name": "fact_sales",
+        "columns": [
+          { "name": "sales_fact_id", "dataType": "int64", "sourceColumn": "sales_fact_id" },
+          { "name": "order_id", "dataType": "string", "sourceColumn": "order_id" },
+          { "name": "line_item_no", "dataType": "int64", "sourceColumn": "line_item_no" },
+          { "name": "date_key", "dataType": "int64", "sourceColumn": "date_key" },
+          { "name": "customer_key", "dataType": "int64", "sourceColumn": "customer_key" },
+          { "name": "product_key", "dataType": "int64", "sourceColumn": "product_key" },
+          { "name": "region_key", "dataType": "int64", "sourceColumn": "region_key" },
+          { "name": "sales_channel", "dataType": "string", "sourceColumn": "sales_channel" },
+          { "name": "quantity", "dataType": "int64", "sourceColumn": "quantity" },
+          { "name": "unit_price", "dataType": "decimal", "sourceColumn": "unit_price" },
+          { "name": "discount_pct", "dataType": "double", "sourceColumn": "discount_pct" },
+          { "name": "gross_amount", "dataType": "decimal", "sourceColumn": "gross_amount" },
+          { "name": "net_sales_amount", "dataType": "decimal", "sourceColumn": "net_sales_amount" },
+          { "name": "cost_amount", "dataType": "decimal", "sourceColumn": "cost_amount" },
+          { "name": "profit_amount", "dataType": "decimal", "sourceColumn": "profit_amount" },
+          { "name": "is_return", "dataType": "int64", "sourceColumn": "is_return" }
+        ],
+        "measures": [
+          { "name": "Total Net Sales", "expression": "SUM(fact_sales[net_sales_amount])", "formatString": "$#,0.00" },
+          { "name": "Total Orders", "expression": "DISTINCTCOUNT(fact_sales[order_id])", "formatString": "#,0" },
+          { "name": "Total Profit", "expression": "SUM(fact_sales[profit_amount])", "formatString": "$#,0.00" },
+          { "name": "Gross Profit Margin %", "expression": "DIVIDE([Total Profit], [Total Net Sales], 0)", "formatString": "0.00%" },
+          { "name": "Average Order Value (AOV)", "expression": "DIVIDE([Total Net Sales], [Total Orders], 0)", "formatString": "$#,0.00" },
+          { "name": "Return Rate %", "expression": "DIVIDE(CALCULATE(COUNTROWS(fact_sales), fact_sales[is_return] = 1), COUNTROWS(fact_sales), 0)", "formatString": "0.00%" },
+          { "name": "Prev Month Net Sales", "expression": "CALCULATE([Total Net Sales], DATEADD(dim_date[full_date], -1, MONTH))", "formatString": "$#,0.00" },
+          { "name": "MoM Sales Growth %", "expression": "VAR Cur = [Total Net Sales] VAR Prev = [Prev Month Net Sales] RETURN IF(NOT ISBLANK(Prev) && Prev <> 0, DIVIDE(Cur - Prev, Prev), BLANK())", "formatString": "+0.0%;-0.0%;0.0%" },
+          { "name": "Regional Revenue Share %", "expression": "DIVIDE([Total Net Sales], CALCULATE([Total Net Sales], ALL(dim_region)), 0)", "formatString": "0.00%" },
+          { "name": "Product Sales Rank", "expression": "RANKX(ALLSELECTED(dim_product[product_name]), [Total Net Sales], , DESC, DENSE)", "formatString": "0" }
+        ]
+      },
+      {
+        "name": "dim_date",
+        "dataCategory": "Time",
+        "columns": [
+          { "name": "date_key", "dataType": "int64", "sourceColumn": "date_key", "isKey": true },
+          { "name": "full_date", "dataType": "dateTime", "sourceColumn": "full_date" },
+          { "name": "year_num", "dataType": "int64", "sourceColumn": "year_num" },
+          { "name": "quarter_label", "dataType": "string", "sourceColumn": "quarter_label" },
+          { "name": "month_num", "dataType": "int64", "sourceColumn": "month_num" },
+          { "name": "month_name", "dataType": "string", "sourceColumn": "month_name" },
+          { "name": "year_month", "dataType": "string", "sourceColumn": "year_month" }
+        ],
+        "hierarchies": [
+          {
+            "name": "Time Hierarchy",
+            "levels": [
+              { "name": "Year", "ordinal": 0, "column": "year_num" },
+              { "name": "Quarter", "ordinal": 1, "column": "quarter_label" },
+              { "name": "Month", "ordinal": 2, "column": "year_month" },
+              { "name": "Date", "ordinal": 3, "column": "full_date" }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "dim_customer",
+        "columns": [
+          { "name": "customer_key", "dataType": "int64", "sourceColumn": "customer_key", "isKey": true },
+          { "name": "customer_id", "dataType": "string", "sourceColumn": "customer_id" },
+          { "name": "customer_name", "dataType": "string", "sourceColumn": "customer_name" },
+          { "name": "segment", "dataType": "string", "sourceColumn": "segment" }
+        ]
+      },
+      {
+        "name": "dim_product",
+        "columns": [
+          { "name": "product_key", "dataType": "int64", "sourceColumn": "product_key", "isKey": true },
+          { "name": "product_id", "dataType": "string", "sourceColumn": "product_id" },
+          { "name": "product_name", "dataType": "string", "sourceColumn": "product_name" },
+          { "name": "category", "dataType": "string", "sourceColumn": "category" },
+          { "name": "sub_category", "dataType": "string", "sourceColumn": "sub_category" },
+          { "name": "standard_cost", "dataType": "decimal", "sourceColumn": "standard_cost" }
+        ],
+        "hierarchies": [
+          {
+            "name": "Product Hierarchy",
+            "levels": [
+              { "name": "Category", "ordinal": 0, "column": "category" },
+              { "name": "Sub-Category", "ordinal": 1, "column": "sub_category" },
+              { "name": "Product", "ordinal": 2, "column": "product_name" }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "dim_region",
+        "columns": [
+          { "name": "region_key", "dataType": "int64", "sourceColumn": "region_key", "isKey": true },
+          { "name": "region_code", "dataType": "string", "sourceColumn": "region_code" },
+          { "name": "region_name", "dataType": "string", "sourceColumn": "region_name" },
+          { "name": "country", "dataType": "string", "sourceColumn": "country" },
+          { "name": "state_province", "dataType": "string", "sourceColumn": "state_province" },
+          { "name": "city", "dataType": "string", "sourceColumn": "city" }
+        ],
+        "hierarchies": [
+          {
+            "name": "Geography Hierarchy",
+            "levels": [
+              { "name": "Region", "ordinal": 0, "column": "region_name" },
+              { "name": "State", "ordinal": 1, "column": "state_province" },
+              { "name": "City", "ordinal": 2, "column": "city" }
+            ]
+          }
+        ]
+      }
+    ],
+    "relationships": [
+      { "name": "fact_to_date", "fromTable": "fact_sales", "fromColumn": "date_key", "toTable": "dim_date", "toColumn": "date_key" },
+      { "name": "fact_to_customer", "fromTable": "fact_sales", "fromColumn": "customer_key", "toTable": "dim_customer", "toColumn": "customer_key" },
+      { "name": "fact_to_product", "fromTable": "fact_sales", "fromColumn": "product_key", "toTable": "dim_product", "toColumn": "product_key" },
+      { "name": "fact_to_region", "fromTable": "fact_sales", "fromColumn": "region_key", "toTable": "dim_region", "toColumn": "region_key" }
+    ]
+  }
+}

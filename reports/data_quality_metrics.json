@@ -1,0 +1,22 @@
+{
+  "run_timestamp_utc": "2026-12-10 07:30:12 UTC",
+  "source_file": "data\\raw\\kaggle_retail_sales.csv",
+  "raw_row_count": 5049,
+  "valid_row_count": 5011,
+  "quarantined_row_count": 38,
+  "duplicate_rows_removed": 15,
+  "null_critical_rows": 9,
+  "null_non_critical_imputed": 6,
+  "invalid_date_rows": 5,
+  "invalid_amount_format_rows": 3,
+  "invalid_negative_amount_rows": 6,
+  "valid_return_rows": 174,
+  "region_values_normalized": 106,
+  "currency_strings_cleaned": 119,
+  "date_formats_standardized": 356,
+  "raw_parseable_net_sales": 2802801.45,
+  "cleaned_net_sales": 2791954.8,
+  "sql_reconciled_net_sales": 2791954.8,
+  "reconciliation_variance_pct": 0.0,
+  "reconciliation_passed": true
+}
